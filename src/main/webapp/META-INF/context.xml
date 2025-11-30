@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+    <Resource name="jdbc/murach"
+              auth="Container"
+              type="javax.sql.DataSource"
+              maxTotal="100"
+              maxIdle="30"
+              maxWaitMillis="10000"
+              username="avnadmin"
+              password="AVNS_TjLcQ2yLiXCxMmyoXfI"
+              driverClassName="org.postgresql.Driver"
+              url="jdbc:postgresql://pg-3984dda0-sqlwebdev.g.aivencloud.com:26386/murach"/>
+</Context>
